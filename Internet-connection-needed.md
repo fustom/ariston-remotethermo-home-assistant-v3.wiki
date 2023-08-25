@@ -1,0 +1,1 @@
+To use this integration you need to connect your device to wifi and have access to the internet. To do that follow the official instructions: https://www.ariston.com/en-uk/smart-home/ariston-net
